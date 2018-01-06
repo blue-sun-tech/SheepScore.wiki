@@ -42,7 +42,7 @@ The default game. Your score is equal to the number of answers in your group. In
 
 Backwards sheep. The objective is to guess the least popular answer. Scores are the same as in sheep, except that your answer must be correct. Usually, no research is allowed in peehs. Lowest score wins.
 
-Incorrect answers are scored in one of two ways:
+Incorrect answers are scored in one of three ways:
 
 **DM Scoring** - Incorrects score 1.5 times the highest correct score. So if the highest correct score was 7, incorrects would receive 11.
 
