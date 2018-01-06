@@ -61,6 +61,7 @@ In kangaroo answers must be incorrect. Incorrect answers score the same as in sh
 
 You can use this mode to score manually, using bonus points. Highest score wins.
 
- 
+# Comments/questions/bugs
 
- 
+Please post to the [thread on 2+2](https://forumserver.twoplustwo.com/59/puzzles-other-games/new-sheep-scoring-program-1165906) with any comments/questions/bug reports.
+
