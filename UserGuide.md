@@ -12,7 +12,7 @@ Next, in the scoring program, click **Sheep > Edit Entries**, and then click Loa
 
 ## Grouping
 
-If you are running something other than a standard sheep, use the **Sheep > Scoring** menu to select the scoring type. The game types are described below in the FAQ.
+If you are running something other than a standard sheep, use the **Sheep > Scoring** menu to select the scoring type. The game types are described below.
 
 After adding the questions and entries, groupings are displayed in the main window. The program will automatically group any answers that are spelled the same. Click the plus button to expand groups and show each answer. The numeric up/down box can be used to move between questions.
 
@@ -24,10 +24,10 @@ The program automatically calculates scores based on your selection of game type
 
 ## Revealing
 
-Use the commands in the **Output **menu to generate and copy posts for your reveal. The posts will be placed in the clipboard.
+Use the commands in the **Output** menu to generate and copy posts for your reveal. The posts will be placed in the clipboard.
 Pausing
 
-If your reveal is so long that you need to take a break, you can save your progress in the **File **menu.
+If your reveal is so long that you need to take a break, you can save your progress in the **File** menu.
  
 # What are the different game types?
 
