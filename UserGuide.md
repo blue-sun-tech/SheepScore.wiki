@@ -25,7 +25,8 @@ The program automatically calculates scores based on your selection of game type
 ## Revealing
 
 Use the commands in the **Output** menu to generate and copy posts for your reveal. The posts will be placed in the clipboard.
-Pausing
+
+## Pausing
 
 If your reveal is so long that you need to take a break, you can save your progress in the **File** menu.
  
